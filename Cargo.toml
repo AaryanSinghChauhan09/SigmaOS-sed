@@ -1,0 +1,19 @@
+[package]
+name = "SigmaOS-sed"
+version = "0.1.0"
+edition = "2021"
+license = "GPL-3.0-or-later"
+description = "sed stream editor: BRE/ERE scripts, s/// flags, line addressing, hold space, branches"
+
+[lib]
+name = "sigmaos_sed"
+path = "src/lib.rs"
+
+[[bin]]
+name = "sigmaos-sed"
+path = "src/main.rs"
+
+[dependencies]
+regex = "1"
+
+[workspace]

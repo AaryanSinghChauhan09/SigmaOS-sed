@@ -1,0 +1,15 @@
+[component]
+name = "SigmaOS-sed"
+tier = 3
+stability = "beta"
+language = "rust"
+description = "sed stream editor: BRE/ERE scripts, s/// flags, line addressing, hold space, branches"
+upstream = []
+
+[contract]
+provides = ["sigmaos-sed", "sed"]
+depends_on = []
+
+[maturity]
+level = "working"
+tests = "cargo test"
