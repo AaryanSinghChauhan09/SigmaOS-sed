@@ -7,9 +7,7 @@ use std::io::{self, BufReader, BufWriter, Write};
 use std::path::PathBuf;
 use std::process::ExitCode;
 
-fn usage() -> ! {
-    eprintln!(
-        "usage: sigmaos-sed [OPTION]... script [input-file]...
+const USAGE: &str = "usage: sigmaos-sed [OPTION]... script [input-file]...
 
   -n, --quiet, --silent   suppress automatic printing
   -E, -r, --regexp-extended  use extended regular expressions
@@ -21,9 +19,16 @@ fn usage() -> ! {
   -h, --help                     this help
 
 With no -e/-f, the first non-option argument is the script.
-"
-    );
+";
+
+fn usage() -> ! {
+    eprintln!("{USAGE}");
     std::process::exit(2);
+}
+
+fn help() -> ! {
+    println!("{USAGE}");
+    std::process::exit(0);
 }
 
 struct Opts {
@@ -75,7 +80,7 @@ fn parse_args() -> Result<Opts, String> {
                 println!("sigmaos-sed 0.1.0");
                 std::process::exit(0);
             }
-            "-h" | "--help" => usage(),
+            "-h" | "--help" => help(),
             "--" => {
                 for rest in args.by_ref() {
                     if !script_from_operand && o.scripts.is_empty() {
