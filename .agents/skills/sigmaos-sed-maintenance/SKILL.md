@@ -1,6 +1,6 @@
 ---
 name: sigmaos-sed-maintenance
-description: Maintain SigmaOS-sed (system): sed stream editor: BRE/ERE scripts, s/// flags, line addressing, hold space, branches
+description: "Maintain SigmaOS-sed (system): sed stream editor: BRE/ERE scripts, s/// flags, line addressing, hold space, branches"
 ---
 
 # SigmaOS-sed Maintenance & Parity Skill
