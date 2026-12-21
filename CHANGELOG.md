@@ -1,12 +1,11 @@
 # Changelog
 
-All notable changes to `SigmaOS-sed` are documented in this file.
+## Unreleased
 
-The format is based on Keep a Changelog, and this project adheres to
-Semantic Versioning for its component contract.
+### Fixed
 
-## [Unreleased]
+- --help prints usage to stdout and exits 0 (2026-12-15, `0b981b5`)
 
-### Added
+### Changed
 
-- Initial SigmaOS component implementation: sed stream editor: BRE/ERE scripts, s/// flags, line addressing, hold space, branches.
+- real stream editor — BRE/ERE, s/// flags, addressing, hold space, branches (2026-12-08, `bf2e7be`)
