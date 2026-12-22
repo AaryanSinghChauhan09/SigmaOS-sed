@@ -6,7 +6,7 @@ sed stream editor: BRE/ERE scripts, s/// flags, line addressing, hold space, bra
 
 SigmaOS-sed is a SigmaOS component. **Language:** rust · **Tier:** 3 · **Stability:** beta
 
-**Provides:** `sigmaos-sed` `sed`
+**Provides:** `sigmaos-sed`, `sed`
 
 **Depends on:** (none)
 
