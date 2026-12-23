@@ -4,6 +4,7 @@ tier = 3
 stability = "beta"
 language = "rust"
 description = "sed stream editor: BRE/ERE scripts, s/// flags, line addressing, hold space, branches"
+license = "GPL-3.0-or-later"
 upstream = []
 
 [contract]
