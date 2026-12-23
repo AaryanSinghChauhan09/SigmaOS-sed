@@ -11,5 +11,5 @@ provides = ["sigmaos-sed", "sed"]
 depends_on = []
 
 [maturity]
-level = "working"
+status = "Implemented"
 tests = "cargo test"

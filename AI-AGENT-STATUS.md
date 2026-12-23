@@ -9,10 +9,10 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 - **Component:** SigmaOS-sed
 - **Description:** sed stream editor: BRE/ERE scripts, s/// flags, line addressing, hold space, branches
 - **Implementation:** Rust — 2 source file(s), ~1405 LOC + 1 shell script(s), ~79 LOC
-- **Language:** rust · **Maturity:** unknown
+- **Language:** rust · **Maturity:** Implemented
 - **Tests:** no `tests/` dir · **CI workflows:** 1
-- **Last commit:** docs: normalize provides formatting to generator convention (2026-12-22)
-- **Working tree:** 3 uncommitted change(s)
+- **Last commit:** docs: add Debian-track readiness and maintenance notes to wiki (2026-12-23)
+- **Working tree:** 1 uncommitted change(s)
 
 ## Connection status
 
@@ -25,8 +25,8 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 ## What's next
 
-- **Declared maturity:** `unknown`
-- Verify declared maturity against `cargo test` evidence in STATUS.md; close any gap before claiming a higher tier.
+- **Declared maturity:** `Implemented`
+- Harden edge cases, extend differential tests against the reference behavior, and wire the component into the ISO image / dependent suites.
 - Agent entry points: `AGENTS.md` (rules), `STATUS.md` (current state + fleet connections), `COMPONENT.toml` (contract), `wiki/` (full docs).
 
 ## AI agent rules for future development
