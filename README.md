@@ -1,9 +1,9 @@
 # SigmaOS-sed
 
 - **Description:** sed stream editor: BRE/ERE scripts, s/// flags, line addressing, hold space, branches
-- **Language:** rust · **Maturity:** beta
+- **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 2 source file(s), ~1405 non-empty LOC
-- **Tests:** none detected
+- **Tests:** inline/unit tests detected
 - **Provides:** `sigmaos-sed`, `sed`
 
 ## CLI
