@@ -23,6 +23,10 @@ usage: sigmaos-sed [OPTION]... script [input-file]...
 With no -e/-f, the first non-option argument is the script.
 ```
 
+## Test evidence
+
+GitHub Actions CI workflow present (.github/workflows)
+
 ## Quick start
 
 ```sh
