@@ -45,7 +45,14 @@ Use this skill whenever modifying `SigmaOS-sed` code, tests, manifests, or docum
 ### 3.2 Component-Specific Rules
 
 ### Component-Specific Rules
-<Add domain-specific rules for this component's area of operation.>
+- **GNU/POSIX Parity & Exit Codes:** Match standard GNU/Debian flags (`-h`/`--help`, `-V`/`--version`, `--json`, `--dry-run`, `--`) and deterministic exit codes (`0`, `1`, `2`).
+- **Streaming Zero-Copy I/O:** Handle arbitrarily large inputs and `SIGPIPE`/broken-pipe cleanly without unbounded buffering.
+- **Mechanism/Policy Split:** Keep reusable logic in `src/lib.rs` and CLI argument parsing in `src/main.rs`.
+
+### SigmaOS & Debian Engineering Principles
+- **Architecture & Design:** SOLID (SRP, OCP, LSP, ISP, DIP), GRASP, Separation of Mechanism & Policy, Law of Demeter, CQS/CQRS, Composition over Inheritance, Gall's Law, Power of Ten, Deutsch Limit, and Rule of Three.
+- **Code Quality & Safety:** `#![forbid(unsafe_code)]`, `#![deny(clippy::all)]`, DRY/KISS/YAGNI, Boy Scout Rule, Zero-Copy where practical, Fail-Fast errors, Secure Defaults, and SigmaOS-only identity (`GPL-3.0-or-later`).
+- **Testing & CI/CD:** Deterministic unit + `tests/` CLI integration tests following Arrange-Act-Assert (AAA) and FIRST, including failure-path tests.
 
 
 ### 3.3 Build & Test Commands
