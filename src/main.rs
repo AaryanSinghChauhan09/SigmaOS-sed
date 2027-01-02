@@ -1,3 +1,5 @@
+#![forbid(unsafe_code)]
+
 //! sigmaos-sed — sed stream editor CLI.
 
 use sigmaos_sed::{self as sed, SedError};
