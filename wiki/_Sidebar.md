@@ -1,6 +1,7 @@
 ## SigmaOS-sed
 
 - [Home](Home.md)
+- [Development-Plan](Development-Plan.md) — SigmaOS-sed — Development Plan
 - [sed_Wiki](sed_Wiki.md) — SigmaOS-sed Component Wiki
 
 ## Fleet
